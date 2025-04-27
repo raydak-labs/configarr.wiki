@@ -5,4 +5,8 @@
 
 Welcome to the configarr wiki!
 
-- logos located at folder `img` in wiki
+- logos available:
+  - <a href="./img/logo.png">PNG</a>
+  - <a href="./img/logo.jpg">JPG</a>
+  - <a href="./img/logo.svg">SVG</a>
+  - <a href="./img/logo.webp">WEBP</a>
